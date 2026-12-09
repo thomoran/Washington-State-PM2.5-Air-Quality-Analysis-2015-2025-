@@ -1,4 +1,3 @@
-# MIS581---Washington-PM2.5-Capstone
 # Washington State PM2.5 Air Quality Analysis (2015–2025)
 
 ## Project Overview
